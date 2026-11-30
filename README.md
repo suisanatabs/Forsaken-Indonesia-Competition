@@ -1,3 +1,11 @@
+## Version 1.6 (Major Update) | November 30, 2026
+
+**Developer Commentary:** Adjust the competition date
+
+**Updated Content:**
+1. Fix the final game date.
+
+=================================================================
 ## Version 1.5 (Major Update) | November 17, 2026
 
 **Developer Commentary:** This update is proposed to provide information about mid-priority stuff.
